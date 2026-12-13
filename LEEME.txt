@@ -1,0 +1,6 @@
+1. Crea un repositorio público en GitHub, por ejemplo career-radar.
+2. Sube index.html, jobs.json y update.py a la raíz. Crea .github/workflows/update.yml con el contenido incluido (GitHub permite crear el archivo con esa ruta).
+3. Settings > Pages > Deploy from a branch > main / root > Save.
+4. Actions > Update radar > Run workflow. Si falla, revisa el registro. El repositorio debe permitir escritura de GITHUB_TOKEN para el workflow.
+5. Abre la URL que aparece en Settings > Pages. Las consultas programadas son cada seis horas, sujetas a disponibilidad de GitHub y fuentes.
+No contiene vacantes inventadas. El primer resultado depende de la ejecución real. No subir CV ni datos personales al repositorio público. Guardadas y aplicadas son locales al navegador. Las fuentes son Himalayas y Remotive; la elegibilidad, vigencia, salario y nacionalidad de empresa requieren comprobación. Los filtros de texto no son una evaluación IA ni garantizan excluir todas las llamadas.
